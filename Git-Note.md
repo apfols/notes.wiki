@@ -9,3 +9,10 @@ Create tag
 
 Share tag to remote  
 `$ git push origin [tagname]`  
+
+Show short commit id  
+`$ git rev-parse --short HEAD`  
+
+Show tag  
+`$ git describe`  
+
