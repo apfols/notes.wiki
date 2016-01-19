@@ -5,7 +5,7 @@ Push the branch on github :
 `$ git push origin [name_of_your_new_branch]`  
   
 Create tag  
-`$ git tag -a [name_of_tag] -m '[description]' `
+`$ git tag -a [name_of_tag] [commit_id] -m '[description]' `
 
 Share tag to remote  
 `$ git push origin [tagname]`  
