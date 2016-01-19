@@ -3,3 +3,9 @@ Create the branch on your local machine and switch in this branch :
   
 Push the branch on github :  
 `$ git push origin [name_of_your_new_branch]`  
+  
+Create tag  
+`$ git tag -a [name_of_tag] -m '[description]' `
+
+Share tag to remote  
+`$ git push origin [tagname]`  
