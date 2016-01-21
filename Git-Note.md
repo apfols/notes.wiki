@@ -5,14 +5,20 @@ Push the branch on github :
 `$ git push origin [name_of_your_new_branch]`  
   
 Create tag  
-`$ git tag -a [name_of_tag] [commit_id] -m '[description]' `
+`$ git tag -a [tag_name] [commit_id] -m '[description]' `
+
+Delete tag  
+`$ git tag -d [tag_name]`
 
 Share tag to remote  
-`$ git push origin [tagname]`  
+`$ git push origin [tag_name]`  
+
+Delete remote tag
+`$ git push origin :refs/tags/[tag_name]`
 
 Show short commit id  
 `$ git rev-parse --short HEAD`  
 
 Show tag  
-`$ git describe`  
+`$ git describe --tags --always HEAD`  
 
