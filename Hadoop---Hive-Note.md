@@ -1,2 +1,2 @@
 Show hive create table sql  
-`> SHOW CREATE TABLE myTable;`
+`> SHOW CREATE TABLE [table_name];`
