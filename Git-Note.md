@@ -4,7 +4,7 @@ Create the branch on your local machine and switch in this branch :
 Push the branch on github :  
 `$ git push origin [name_of_your_new_branch]` 
 
-Push all tags 
+Push all tags  
 `git push --tags` 
   
 Create tag  
@@ -16,7 +16,7 @@ Delete tag
 Share tag to remote  
 `$ git push origin [tag_name]`  
 
-Delete remote tag 
+Delete remote tag  
 `git push --delete origin [tag_name]`
 
 Show short commit id  
