@@ -1,0 +1,20 @@
+# Functional Requirement
+* Context
+
+* Users / Actors
+ 
+* Use cases
+* Schema
+* Code design
+* API
+* Architecture
+
+
+
+# Non-Functional Requirement
+* Performance
+* Security
+* Scalability
+* Availability / Reliability
+* Technical Stack
+* Deployment
